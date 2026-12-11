@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<title>Бурхан Халдун тайгын аялал</title>
+<meta name="claude:search" content="Бурхан Халдун уул руу 4 өдөр 3 шөнийн тайгын аяллын танилцуулга сайт. Чингис хотоос Батширээт сумаар дамжин явах маршрут, өдрийн хөтөлбөр, зардал, хэрэгслэл, зөвлөмж. Хар ногоон дэвсгэр дээр шатсан улбар шар өнгөтэй, аяллын брошюр маягийн загвартай.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Oswald:wght@500;700&family=Marck+Script&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1a2121;--bg2:#222b2b;--rust:#b5532f;--rust2:#d2693f;--ink:#fff;--mute:#c9d1d0;--line:#34403f;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Montserrat,Arial,sans-serif}
+h1,h2,h3{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:700;margin:0;line-height:1.1}
+.script{font-family:"Marck Script","Brush Script MT",cursive;font-weight:400}
+nav{position:sticky;top:0;z-index:5;background:rgba(26,33,33,.94);backdrop-filter:blur(6px);display:flex;gap:6px;overflow-x:auto;padding:12px 20px;border-bottom:1px solid var(--line)}
+nav a{color:var(--mute);text-decoration:none;font-size:14px;font-weight:600;padding:6px 14px;border-radius:99px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:var(--rust);color:#fff;outline:none}
+.hero{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:flex-end;padding:40px 6vw 64px;overflow:hidden;background:linear-gradient(180deg,#1a2121 0%,#3a2a24 30%,#8c3d1f 58%,#d2693f 72%,#1a2121 100%)}
+.hero svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:55%}
+.hero>*{position:relative}
+.pill{align-self:flex-start;background:#111;border-radius:99px;padding:6px 18px;font-size:13px;font-weight:600;margin-bottom:auto}
+.hero .script{font-size:clamp(44px,9vw,96px);line-height:1;margin-top:40px;transform:rotate(-4deg);transform-origin:left}
+.hero h1{font-size:clamp(44px,10vw,120px);text-transform:uppercase;letter-spacing:.01em}
+.tag{display:inline-block;margin-top:20px;border:1.5px solid var(--rust2);background:rgba(26,33,33,.6);color:#fff;padding:8px 22px;border-radius:99px;font-style:italic;font-weight:600}
+section{padding:72px 6vw;max-width:1100px;margin:0 auto}
+h2{font-size:clamp(30px,5vw,48px);text-transform:uppercase;margin-bottom:28px}
+.lead{font-size:18px;max-width:62ch;color:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:32px}
+.fact{background:var(--bg2);border-left:4px solid var(--rust);padding:16px 18px;border-radius:0 14px 14px 0}
+.fact b{display:block;font:700 22px Oswald,sans-serif;color:var(--rust2)}
+.pin{background:var(--rust);border-radius:22px;padding:18px 22px;margin-bottom:14px;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.pin .ic{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 50% 30%,#f0a56e,#5a2512);flex:none}
+.pin h3{font-size:22px;text-transform:uppercase}
+.pin p{margin:4px 0 0;font-size:14px;line-height:1.5}
+.wrap{background:var(--bg2);max-width:none}
+.wrap>div{max-width:1100px;margin:0 auto}
+.days{display:grid;gap:14px}
+.day{display:grid;grid-template-columns:150px 1fr;border:1.5px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.day .d{background:var(--rust);padding:18px;font:700 20px/1.2 Oswald,sans-serif;text-transform:uppercase}
+.day .d small{display:block;font:600 13px Montserrat,sans-serif;margin-top:8px;text-transform:none;opacity:.92}
+.day ul{margin:0;padding:18px 22px 18px 38px;color:var(--mute)}
+.day h3{padding:16px 22px 0;font-size:20px;text-transform:uppercase}
+.cost{background:var(--rust);max-width:none}
+.cost>div{max-width:1100px;margin:0 auto}
+.cost ul{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:12px;font-weight:600}
+.cost li::before{content:"✓";display:inline-grid;place-items:center;width:26px;height:26px;border:2px solid #fff;border-radius:50%;margin-right:12px;font-size:14px}
+.note{background:rgba(26,33,33,.28);border-radius:14px;padding:16px 20px;font-size:15px}
+.cars{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:24px}
+.car{background:var(--bg2);border-radius:14px;padding:18px 20px}
+.car b{font:700 20px Oswald,sans-serif}
+.car em{display:block;color:var(--rust2);font-style:normal;font-weight:800;margin:4px 0}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.tip{background:var(--bg2);border-top:4px solid var(--rust);padding:22px;border-radius:0 0 16px 16px}
+.tip h3{font-size:21px;text-transform:uppercase;margin-bottom:10px}
+.tip p{margin:0;color:var(--mute);font-size:15px}
+.checks{margin-top:34px;font-weight:700;text-align:center;letter-spacing:.04em;line-height:2.1}
+footer{text-align:center;padding:48px 20px 64px;color:var(--mute);border-top:1px solid var(--line)}
+footer .script{font-size:34px;color:#fff}
+@media(max-width:640px){.day{grid-template-columns:1fr}.pin{grid-template-columns:1fr}.hero{min-height:80vh}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#about">Аяллын тухай</a><a href="#places">Очих газрууд</a><a href="#plan">Өдрийн хөтөлбөр</a><a href="#cost">Зардал</a><a href="#gear">Хэрэгсэл</a><a href="#tips">Зөвлөмж</a>
+</nav>
+
+<header class="hero">
+<span class="pill">Skyward Journeys</span>
+<svg viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 400V250l110-40 90 60 130-110 120 90 150-130 140 110 120-70 130 90 110-50v300z" fill="#1a2121" opacity=".55"/><path d="M0 400V320l140-60 110 50 170-90 130 80 180-70 150 70 130-40 190 50v90z" fill="#1a2121"/></svg>
+<div class="script">Бурхан Халдун</div>
+<h1>Тайгын аялал</h1>
+<div><span class="tag">4 өдөр · 3 шөнө · ~900–1,100 км</span></div>
+</header>
+
+<section id="about">
+<h2>Аяллын талаар</h2>
+<p class="lead">Онгон дагшин тайга, улаан цайвар уулын явган алхалт, түүхэн тахилгат орчны нэг дор мэдрэмж. Чингис хотоос Батширээт сумаар дамжин Бурхан Халдун уулын бэлд очиж, уулын хөлд байгальд буудаллана.</p>
+<div class="facts">
+<div class="fact"><b>Чиглэл</b>Улаанбаатар → Чингис хот (Хэнтий аймаг) → Батширээт сум → Бурхан Халдун уул</div>
+<div class="fact"><b>Хугацаа</b>4 хоног, 3 шөнө</div>
+<div class="fact"><b>Аяллын төрөл</b>Түүхэн, байгаль, эко</div>
+<div class="fact"><b>Онцлог</b>ЮНЕСКО-гийн дэлхийн өвд бүртгэгдсэн, эртнээс Монголд тахигддаг ариун нутаг</div>
+</div>
+<p class="lead" style="margin-top:28px">Бурхан Халдун нь дархан цаазат, ариун дагшин бүс нутаг тул урьдчилан зөвшөөрөл аваад, батлагдсан маршрутаар аялна. Улирлын цаг агаараас огцом өөрчлөгддөг тул дулаан хувцас, салхи хамгаалалттай хувцас заавал авна.</p>
+</section>
+
+<section id="places">
+<h2>Очих газрууд</h2>
+<div class="pin"><div class="ic"></div><div><h3>Улаанбаатар хот</h3><p>Аялал эхлэх цаг. Хүнс, дулаан хувцас, офлайн газрын зураг болон зөвшөөрлөө шалгаж, сүүлийн бэлтгэлээ хангана.</p></div></div>
+<div class="pin"><div class="ic"></div><div><h3>Хэнтий аймаг</h3><p>Чингис хотоор дайран өнгөрнө. Түүхэн нутаг, замдаа ам, хүнсээ нөхөх шатахуун, хүнсний дэлгүүртэй сүүлчийн томоохон хот.</p></div></div>
+<div class="pin"><div class="ic"></div><div><h3>Батширээт сум</h3><p>Тайга, Онон голын сав дагуух ой модтой сум. Бурхан Халдун руу орохын өмнөх хамгийн сүүлийн суурин. Энэ сумаас цааш гар утасны сүлжээ тасрана.</p></div></div>
+<div class="pin"><div class="ic"></div><div><h3>Бурхан Халдун уул</h3><p>ЮНЕСКО-д бүртгэгдсэн, ариун дагшин уул. Зэвсэггүй, хүндэтгэлтэйгээр алхаж, байгальд хог үлдээхгүй буцна.</p></div></div>
+</section>
+
+<section id="plan" class="wrap"><div>
+<h2>Өдрийн хөтөлбөр</h2>
+<p class="lead" style="margin-bottom:28px">4 хүний баг, нэг 4x4 машин. Чингис хотод буудаллаж, тайгын захад майханд хоноглоно.</p>
+<div class="days">
+<div class="day"><div class="d">1-р өдөр<small>Чингис хот · ~330 км</small></div><ul><li>08:00 цагт УБ-аас хөдөлнө</li><li>Засмал зам, Khanburged Hotel-д буудаллана</li><li>Маргаашийн бартаат замын бэлтгэл</li></ul></div>
+<div class="day"><div class="d">2-р өдөр<small>Тайгын зах · ~220 км</small></div><ul><li>Шороон зам, шалган нэвтрүүлэх цэг</li><li>Дархан цаазат газрын бүртгэл</li><li>Зөвшөөрөгдсөн цэгт майхан отор</li></ul></div>
+<div class="day"><div class="d">3-р өдөр<small>Оргил ба байгаль</small></div><ul><li>Зөвшөөрөгдсөн жимээр явган алхана</li><li>Тайга, улсын уужим харагдац</li><li>Овоонд хүндэтгэл, отогт ампрана</li></ul></div>
+<div class="day"><div class="d">4-р өдөр<small>Буцах зам · ~550 км</small></div><ul><li>Майхан, хогоо бүрэн цуглуулна</li><li>Батширээт, Чингис хотоор дайрна</li><li>Орой Улаанбаатарт ирнэ</li></ul></div>
+</div>
+</div></section>
+
+<section id="cost" class="cost"><div>
+<h2>Зардал</h2>
+<ul>
+<li>Нийт: 1.27 – 1.75 сая ₮ (4 хүн)</li>
+<li>1 хүнд: ~317,500 – 437,500₮</li>
+<li>Буудал: Khanburged (2 өрөө)</li>
+<li>Машин: 4x4, трос, нөөц дугуй</li>
+</ul>
+<div class="note">Зочид буудалд 4 ортой 1 өрөө авбал нийт зардал 1,170,000 – 1,600,000₮, 1 хүнд 292,500 – 400,000₮ болж буурна.</div>
+<div class="cars">
+<div class="car"><b>Land Cruiser 200</b><em>250–450 мянга ₮ / хоног</em>Таван тухтай, 4–5 хүнд тохиромжтой. Зардал өндөр, шаварт нарийн замд хэрэгтэй.</div>
+<div class="car"><b>УАЗ Фургон</b><em>150–250 мянга ₮ / хоног</em>Бартаат, 6–8 хүн ба ачаанд уужим. Сэгсрэлт ихтэй, жолоочтой явах нь найдвартай.</div>
+</div>
+</div></section>
+
+<section id="gear">
+<h2>Хэрэгслэл</h2>
+<div class="tips">
+<div class="tip"><h3>Паспорт ба бичиг</h3><p>Биеийн байцаалтын үнэмлэх, зөвшөөрлийн баримт, даатгал.</p></div>
+<div class="tip"><h3>Газрын зураг</h3><p>Офлайн газрын зураг, зөөврийн цэнэглэгч, нөөц гар чийдэн.</p></div>
+<div class="tip"><h3>Бэлэн мөнгө</h3><p>Сумын нутагт карт ажиллахгүй тул бэлэн мөнгө авна.</p></div>
+<div class="tip"><h3>Ачаа тээш</h3><p>Дулаан унтлагын уут, ус нэвтэрдэггүй майхан, хүнс, ус.</p></div>
+</div>
+<div class="checks script" style="font-size:22px">Сүлжээ тасарна · Дулаан хувцас · Алын аюулгүй · Хогтүй аялна · Архигүй · Эмийн сан авна</div>
+</section>
+
+<section id="tips">
+<h2>Аялагчдад өгөх чухал зөвлөмж</h2>
+<div class="tips">
+<div class="tip"><h3>Автомашин, техникийн бэлтгэл</h3><p>Тайгын зам маш бартаатай, намаг шавар, чулуурхаг даваа, горхи гол гатлах тул зөвхөн туулах чадвар сайтай 4x4 машинаар явна. Явахын өмнө дугуй, тэнхлэг, тормос, тос маслоо шалгаж; бүрэн хийтэй нөөц дугуй, домкрат, трос (чирэх оосор), хүрз, сүх зэргийг заавал авч яваарай.</p></div>
+<div class="tip"><h3>Хувцас, хээрийн тоноглол</h3><p>Тайгын уур амьсгал эрс тэс бөгөөд зун ч орой, өглөөдөө хүйтэн сэрүүн болдог. Салхи, бороо нэвтэрдэггүй дулаан куртик, чийг татдаггүй уулын гутал, дулаан малгай, бээлий, дулаан унтлагын уут (sleeping bag), ус нэвтэрдэггүй майхан бэлтгээрэй.</p></div>
+<div class="tip"><h3>Байгаль хамгаалал ба ёс заншил</h3><p>Бурхан Халдун нь онцгой хамгаалалттай дархан цаазат газар бөгөөд тахилгат уул тул ил гал түлэхдээ галын аюулгүй байдлыг чанд сахих, ямар ч хог хаягдал үлдээлгүй бүгдийг уутлан буцааж авчрах, архи согтууруулах ундаа хэрэглэхгүй байх, уулын оргил орчимд чанга дуу чимээ гаргалгүй хүндэтгэлтэй аялахыг зөвлөж байна.</p></div>
+<div class="tip"><h3>Холбоо барих ба эрүүл мэнд</h3><p>Батширээт сумаас цааш гар утасны сүлжээ тасрах тул ар гэрийнхэндээ урьдчилан мэдэгдэх, анхны тусламжийн эмийн сан (өвчин намдаах, гэдэсний эм, шархны лент, шумуулны цацлага)-г биедээ авч яваарай.</p></div>
+</div>
+</section>
+
+<footer><div class="script">Explore · Experience · Remember</div><p>Skyward Journeys · Бурхан Халдун тайгын аялал</p></footer>
+</body>
+</html>
